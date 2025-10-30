@@ -30,7 +30,6 @@ ds_candidate_kishor_sadavarte/
 - Jupyter Notebook
 
 ### Required Libraries
-```bash
 pip install pandas numpy matplotlib seaborn warnings
 
 
